@@ -1,0 +1,20 @@
+takes two text or documents
+computes how similar they are
+shows similarity scores and how similar they are
+
+things to think about:
+plagiarism detection
+document comparison
+could be for resume and job description matching
+
+MVP features:
+clean and preprocess text X
+convert text into vectors using TF-IDF X
+compute similarity score X
+return top overlapping words X
+
+optional features:
+sentence embeddings
+pdf upload (GUI)
+plagiarism-style highlighting
+Rest API
